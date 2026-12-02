@@ -9,7 +9,7 @@ import os
 
 LINE = (
     "v2.4.1: Succulent survived 11 months untouched on the windowsill. "
-    "Watered Tuesday, dead by Friday. Root cause: the watering."
+    "Watered Tuesday, dead Friday. Root cause: the watering."
 )
 
 
